@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="837a6c64-7253-4895-aa10-8021880f06a4" name="Changes" comment="yup, doing this now" />
+    <list default="true" id="837a6c64-7253-4895-aa10-8021880f06a4" name="Changes" comment="yup, doing this now">
+      <change afterPath="$PROJECT_DIR$/images/updated_crafting_recipe.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Crafting Recipe.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Using the Enchantment Transferrer.gif" beforeDir="false" afterPath="$PROJECT_DIR$/gifs/use.gif" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,22 +17,29 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Dillon8775"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Dillon8775&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Dillon8775/ImageGIFs.git",
-    "accountId": "44b70130-f7f2-4043-a8f3-79d0c5b4bef3"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Dillon8775/ImageGIFs.git&quot;,
+    &quot;accountId&quot;: &quot;44b70130-f7f2-4043-a8f3-79d0c5b4bef3&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="38wiTRE1sEamtikSbyPT9eluVBm" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="autoscrollToSource" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -35,22 +49,23 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "enchantment-transferring",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "E:/Desktop/Programming/ImageGIFs"
+    "last_opened_file_path": "E:/Desktop/Programming/ImageGIFs",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
-  <component name="RunManager">
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="ImageGIFs" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="ImageGIFs" />
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\dillo\Desktop\Programming\Minecraft Modding\ImageGIFs\gifs" />
+      <recent name="C:\Users\dillo\Desktop\Programming\Minecraft Modding\ImageGIFs\images" />
+    </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
